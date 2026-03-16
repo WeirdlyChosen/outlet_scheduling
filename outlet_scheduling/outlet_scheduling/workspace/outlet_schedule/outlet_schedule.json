@@ -1,0 +1,46 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"cKODvScg5s\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Outlet Schedule</span>\",\"col\":12}},{\"id\":\"Yw8lOLjV0Q\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Schedule\",\"col\":3}},{\"id\":\"8fTV8-2dQB\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Outlet\",\"col\":3}}]",
+ "creation": "2026-03-17 00:01:39.729097",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "share",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Outlet Schedule",
+ "links": [],
+ "modified": "2026-03-17 00:04:06.173428",
+ "modified_by": "Administrator",
+ "module": "Outlet Scheduling",
+ "name": "Outlet Schedule",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 29.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Schedule",
+   "link_to": "Shift Schedule",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Outlet",
+   "link_to": "Outlet",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Outlet Schedule"
+}

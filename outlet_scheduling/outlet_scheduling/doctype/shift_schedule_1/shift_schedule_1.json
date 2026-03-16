@@ -1,0 +1,44 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-12 20:32:29.273877",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "nama",
+  "first_name"
+ ],
+ "fields": [
+  {
+   "fieldname": "nama",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Shift 1",
+   "options": "Employee"
+  },
+  {
+   "fetch_from": "nama.first_name",
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Nama",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-03-04 11:19:03.904972",
+ "modified_by": "Administrator",
+ "module": "Outlet Scheduling",
+ "name": "Shift Schedule 1",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
